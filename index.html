@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leylifer Kesici | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="night">
+    <!-- Üst Navigasyon -->
+    <header class="navbar">
+        <div class="container nav-inner">
+            <a href="#hero" class="logo">Leylifer<span class="dot">.</span></a>
+            <nav class="nav-links">
+                <a href="#hakkimda">Hakkımda</a>
+                <a href="#yolculugum">Yolculuğum</a>
+                <a href="#projeler">Projeler</a>
+                <a href="#iletisim" class="nav-cta">İletişim</a>
+            <button id="theme" aria-label="Tema / Theme" aria-pressed="true">☀</button><button id="lang">EN</button></nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 01 / Hero Bölümü -->
+        <section id="hero" class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <span class="section-index">01 / 04  ·  BİLECİK, TR</span>
+                    <h1>
+                        Merhaba, ben<br><span class="serif-italic">Leylifer.</span>
+                    </h1>
+                    <p class="hero-desc">Bilecik Şeyh Edebali Üniversitesi’nde bilgisayar mühendisliği öğrencisiyim. Kariyerime veri analisti olarak başlayıp zamanla veri bilimi ve makine öğrenmesi alanlarında ilerlemek istiyorum.</p>
+                    <div class="hero-actions">
+                        <a href="#projeler" class="btn btn-primary">Projeleri İncele</a>
+                        <a href="#iletisim" class="btn btn-outline">Birlikte Üretelim ↓</a>
+                    </div>
+                </div>
+
+                <!-- Sağ Taraf İnteraktif Küre Alanı -->
+                <div class="hero-visual">
+                    <div class="orbit-wrapper">
+                        <span class="track"><i></i><i></i><i></i></span>
+                        <span class="track inner"></span>
+                        <a class="initial" href="#projeler" aria-label="Projeler / Projects"></a>
+                        <button class="figure" type="button" aria-label="El salla / Wave" title="El salla / Wave">
+                            <span class="torso"></span><span class="wave"></span>
+                            <span class="left-leg"></span><span class="right-leg"></span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 02 / Hakkımda & Odak Alanları -->
+        <section id="hakkimda" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index">02 / 04</span>
+                    <h2>Neleri <span class="serif-italic">merak ediyorum?</span></h2>
+                    <p class="section-subtitle">Bir kelime öğrenme uygulamasında hangi kelimeleri hatırlamak daha zor? Tekrar aralığı bunu nasıl etkiliyor? Geliştirdiğim uygulamalardan yola çıkarak böyle sorulara verilerle yanıt aramak istiyorum.</p>
+                </div>
+
+                <div class="focus-grid">
+                    <article class="focus-card">
+                        <div class="card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <polyline points="16 18 22 12 16 6"></polyline>
+                                <polyline points="8 6 2 12 8 18"></polyline>
+                            </svg>
+                        </div>
+                        <h3>Veri analizi</h3>
+                        <p>Veri bilimi eğitimimde SQL öğreniyorum. Python ile verileri inceleyip bulgularımı anlaşılır grafiklerle paylaşmak istiyorum.</p>
+                    </article>
+
+                    <article class="focus-card">
+                        <div class="card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <circle cx="12" cy="12" r="3"></circle>
+                                <path d="M12 2v4m0 12v4M4.93 4.93l2.83 2.83m8.48 8.48l2.83 2.83M2 12h4m12 0h4M4.93 19.07l2.83-2.83m8.48-8.48l2.83-2.83"></path>
+                            </svg>
+                        </div>
+                        <h3>Görüntü işleme</h3>
+                        <p>Python, OpenCV ve MediaPipe ile parmak sayan bir prototip geliştirdim. Farklı ışık koşullarında 30’dan fazla deneme yaptım.</p>
+                    </article>
+
+                    <article class="focus-card">
+                        <div class="card-icon">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                                <rect x="3" y="3" width="18" height="18" rx="3"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                            </svg>
+                        </div>
+                        <h3>Web ve mobil</h3>
+                        <p>BBClub sitesini geliştirirken etkinlik duyurularını yönetmeyi, Kampüsün Nabzı’nda ise Android arayüzünü bir REST API’ye bağlamayı öğrendim.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 03 / Yolculuğum -->
+        <section id="yolculugum" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index">03 / 04</span>
+                    <h2>Öğrenme <span class="serif-italic">yolculuğum.</span></h2>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="timeline-year">2024 — Günümüz</span>
+                        <div class="timeline-content">
+                            <h3>Bilgisayar Mühendisliği Lisans Eğitimi</h3>
+                            <p>İkinci sınıfta nesne yönelimli programlama ve sayısal tasarım dersleri alıyorum.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-year">2026</span>
+                        <div class="timeline-content">
+                            <h3>Kampüs projeleri</h3>
+                            <p>BBClub sitesini geliştirdim. İki kişilik ekibimizde Kampüsün Nabzı’nın Android tarafını üstlendim.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item">
+                        <span class="timeline-year">Sürekli</span>
+                        <div class="timeline-content">
+                            <h3>Gömülü Sistemler &amp; Bilgisayarlı Görü</h3>
+                            <p>Arduino ile donanımı, OpenCV ve MediaPipe ile görüntü işlemeyi keşfediyorum.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 04 / Projeler -->
+        <section id="projeler" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-index">04 / 04</span>
+                    <h2>Seçili <span class="serif-italic">projeler.</span></h2>
+                </div>
+
+                <div class="projects-grid">
+
+<article class="project-card">
+  <div class="project-info">
+    <span class="tag">Android · REST API</span>
+    <h3>Kampüsün Nabzı</h3>
+    <p>Öğrenciler anonim yardım isteği oluşturabiliyor ve haritada etkinlik bulabiliyor. Android arayüzünü tasarladım, ekip arkadaşımın geliştirdiği API’ye bağladım ve uygulamayı test ettim.</p>
+    <a class="project-link" href="https://github.com/leyliferKesici/kampusNabzi">GitHub’da incele ↗</a>
+  </div>
+  <a href="https://github.com/leyliferKesici/kampusNabzi"><img class="cover" src="images/kampus.jpg" alt="Kampüsün Nabzı"></a>
+</article>
+
+<article class="project-card">
+  <div class="project-info">
+    <span class="tag">Web</span>
+    <h3>BBClub</h3>
+    <p>Kulübümüzün sitesini sıfırdan tasarlayıp geliştirdim. Öğrenciler etkinlik ve duyuruları telefondan veya bilgisayardan takip edebiliyor.</p>
+    <a class="project-link" href="https://bbclub.space/">Siteyi ziyaret et ↗</a>
+  </div>
+  <a href="https://bbclub.space/"><img class="cover" src="images/bbclub.jpg" alt="BBClub"></a>
+</article>
+</div></div></section>
+
+        <!-- Alıntı Bandı -->
+        <section class="quote-banner">
+            <div class="container">
+                <p class="quote-text">
+                    “En güzel fikirler, <span class="serif-italic">merak etmeyi</span> bırakmayınca geliyor.”
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- İletişim & Footer -->
+    <footer id="iletisim" class="footer">
+        <div class="container footer-inner">
+            <div>
+                <h2>Birlikte bir şeyler <span class="serif-italic">üretelim.</span></h2>
+                <p class="footer-desc">Gerçek verilerle çalışabileceğim bir veri analisti stajı arıyorum. Staj fırsatları veya ortak projeler için bana ulaşabilirsin.</p>
+            </div>
+            <div class="social-links">
+                <a href="https://github.com/leyliferKesici" target="_blank" rel="noopener">GitHub ↗</a>
+                <a href="https://www.linkedin.com/in/leylifer-kesici-b74a0237b/" target="_blank" rel="noopener">LinkedIn ↗</a>
+                
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>© 2026 Leylifer. Tüm hakları saklıdır.</span>
+            <a href="#hero" class="back-to-top">Yukarı ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
